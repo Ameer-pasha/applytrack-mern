@@ -100,11 +100,13 @@ Run the backend validator and schema checks with `npm --workspace server test`. 
 4. Check invalid input (`status: "Pending"`, an invalid URL, or missing company) and an invalid ID; the API should return a useful `400` response.
 5. In the browser, create, edit, view, search, filter, sort, and delete a record. Confirm the dashboard counts change after each write.
 
-In the implementation environment, `npm test` passed all 9 validation and schema checks, `npm run build` completed, and `npm audit --omit=dev` reported 0 vulnerabilities. In the local VS Code run, MongoDB connected to `applytrack`, `/api/health` returned `database: "connected"`, and the dashboard loaded with an empty collection. Create, edit, and delete workflows still need a full end-to-end check.
+In the implementation environment, `npm test` passed all 9 validation and schema checks, `npm run build` completed, and `npm audit --omit=dev` reported 0 vulnerabilities. In the local VS Code run, MongoDB connected to `applytrack` and `/api/health` returned `database: "connected"`. The live dashboard was used to create and update an application and to check search, status filtering, and details. The delete workflow has not been end-to-end verified.
 
 ## Screenshots
 
-The dashboard was opened in Chrome after fixing a missing React import. No screenshot file is included. MongoDB connection and dashboard loading were verified; create, edit, and delete workflows remain unverified.
+The screenshot shows the live dashboard overview. Application rows are below the captured area to keep local application details private.
+
+![ApplyTrack dashboard overview](client/public/screenshots/dashboard.png)
 
 ## AI development experience
 
